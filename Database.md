@@ -6,4 +6,18 @@ The database is an in-memory database. The reason I did this is because I wanted
 
 | File |
 | --- |
-| ~\Staffify\Database\DatabaseContext.cs |
+| [~\Staffify\Database\DatabaseContext.cs](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/Staffify/Database/DatabaseContext.cs) |
+
+To setup the database, I created a Database Context based off of EFCore's DbContext. For the options, I configured the database name. From there I made the only "table" needed, Employees.
+
+```c#
+// Build DB - Options
+protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+{
+    // Set DB name
+    optionsBuilder.UseInMemoryDatabase(databaseName: "StaffifyDB");
+}
+
+// Tables
+public DbSet<Employee>? Employees { get; set; }
+```
