@@ -4,7 +4,7 @@ In the builder, I define what services will be used by the web application and t
 builder.Services.AddScoped<Database>();
 ```
 
-The second is a service that will exist just for the user session. This is based off of the [AppSingletonData class]().
+The second is a service that will exist just for the user session. This is based off of the [AppSingletonData class](https://github.com/zachsanford/WRM-Software-Assessment/wiki/Models#-appsingletondata).
 
 ```c#
 builder.Services.AddSingleton<AppSingletonData>();
