@@ -21,7 +21,7 @@ public string ButtonText { get; set; } = "Close";
 public string Route { get; set; } = "/";
 ```
 
-These parameters also contain defaults so I can call the component on a web page without explicitly adding parameters. Here I use it in the [Employee Details page]().
+These parameters also contain defaults so I can call the component on a web page without explicitly adding parameters. Here I use it in the [Employee Details page](https://github.com/zachsanford/WRM-Software-Assessment/wiki/Pages#%EF%B8%8F-employee-details).
 
 ```c#
 <Modal Title="Update Details" Body="The employee has been successfully updated" ButtonText="Close" Route="/" />
