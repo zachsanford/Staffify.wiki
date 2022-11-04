@@ -8,7 +8,7 @@ The database is an in-memory database. The reason I did this is because I wanted
 | --- |
 | [~\Staffify\Database\DatabaseContext.cs](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/Staffify/Database/DatabaseContext.cs) |
 
-To setup the database, I created a Database Context based off of EFCore's DbContext. For the options, I configured the database name. From there I made the only "table" needed, Employees.
+To setup the database, I created a Database Context based off of EFCore's DbContext. For the options, I configured the database name. From there I made the only "table" needed, Employees. This table is based off of the [Employee Model](https://github.com/zachsanford/WRM-Software-Assessment/wiki/Models#-employee).
 
 ```c#
 // Build DB - Options
