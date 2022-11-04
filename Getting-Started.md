@@ -9,6 +9,6 @@ Download the latest .NET 6 SDK and install it. Afterward download this repositor
 
 ![Download-Run](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/assets/img/Download-Run.gif)
 
-This will start the webserver and open a web browser to the index page of Staffify. [^1]
+This will start the webserver and open a web browser to the index page of Staffify.
 
-[^1]: Your web browser may issue a warning about the web page. Click on "Advanced" and then "Proceed to web page".
+Any issues? Email me at sanfordzachary@duck.com
