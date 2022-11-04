@@ -26,3 +26,5 @@ These parameters also contain defaults so I can call the component on a web page
 ```c#
 <Modal Title="Update Details" Body="The employee has been successfully updated" ButtonText="Close" Route="/" />
 ```
+
+![modal](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/assets/img/modal.jpg)
