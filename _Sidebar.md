@@ -13,6 +13,9 @@
 > * 🚧 [Setting Up][database-setting-up]
 > * 🔌 [Interface][database-interface]
 > * ⚙️ [Class][database-class]
+* 📜 [Logging][logging]
+> * 🔍 [Overview][logging-overview]
+> * 📝 [Configuration][logging-configuration]
 * 🧑‍🤝‍🧑 [Models][models]
 > * 🔍 [Overview][models-overview]
 > * 🧑‍💼 [Employee][models-employee]
@@ -37,6 +40,9 @@
 [database-setting-up]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Database#-setting-up
 [database-interface]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Database#-interface
 [database-class]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Database#%EF%B8%8F-class
+[logging]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Logging
+[logging-overview]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Logging#-overview
+[logging-configuration]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Logging#-configuration
 [models]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Models
 [models-overview]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Models#-overview
 [models-employee]: https://github.com/zachsanford/WRM-Software-Assessment/wiki/Models#-employee
