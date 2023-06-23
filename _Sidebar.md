@@ -1,4 +1,4 @@
-# WRM Wiki
+# Staffify Wiki
 * 🏠 [Home][home]
 * 📢 [Getting Started][getting-started]
 * 📚 [About][about]
