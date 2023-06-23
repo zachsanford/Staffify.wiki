@@ -1,6 +1,6 @@
 ### 🔍 Overview
 
-Staffify was created to demonstrate the requirements of the WRM Software Assessment. The requirements can be found [here](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/assets/docs/WRM-Developer-Candidate-Assessment.pdf).
+Staffify was created to demonstrate the requirements of a Software Assessment. The requirements can be found [here](https://github.com/zachsanford/WRM-Software-Assessment/blob/main/assets/docs/WRM-Developer-Candidate-Assessment.pdf).
 
 ### 🖥️ Technologies
 
